@@ -43,7 +43,7 @@ spec:
   steps:
 
   - name: render-snapshot
-    image: quay.io/konflux-ci/release-service-utils:latest@sha256:16a1f636699f003bf85f423712652b22e13290acb0f3c6d86850fb92deb0d208
+    image: quay.io/konflux-ci/release-service-utils:latest@sha256:1ce2457923e826e961f45b3baf1f060145f15f07d476065b4342068ab6e67430
     imagePullPolicy: IfNotPresent
     env:
     - name: COMPONENT_MAPPINGS
@@ -390,6 +390,6 @@ spec:
           main()
 
   - name: create-snapshot
-    image: registry.redhat.io/openshift4/ose-cli-rhel9:v4.21@sha256:bb8c70fb4b6812a6d46313655ad271b13eb72fb8794340e20292d31f793ab317
+    image: registry.redhat.io/openshift4/ose-cli-rhel9:v4.22@sha256:29fe575e6e27351b2730622b16e668c10d5fe670e5939a4e9291538126896b0c
     imagePullPolicy: IfNotPresent
     script: oc create -f snapshot.json
