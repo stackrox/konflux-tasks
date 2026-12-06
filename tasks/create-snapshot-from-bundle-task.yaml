@@ -43,7 +43,7 @@ spec:
   steps:
 
   - name: render-snapshot
-    image: quay.io/konflux-ci/release-service-utils:latest@sha256:1de5a2a51e1a1b8d4c92250cc63f39f06712ff559f90ad08123a347a0da45530
+    image: quay.io/konflux-ci/release-service-utils:latest@sha256:77950b658341d6f9045cdbd9fcde95503eb18e2c3dfc6565791ab5600f543516
     imagePullPolicy: IfNotPresent
     env:
     - name: COMPONENT_MAPPINGS
