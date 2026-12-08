@@ -18,7 +18,7 @@ spec:
     description: Image digest in the format `sha256:abcdef0123`.
   steps:
   - name: wait-for-image
-    image: quay.io/konflux-ci/release-service-utils:latest@sha256:675f38b37a5821cbaae9e5478a5f3ed44b632ce32c47d706d8d3d36d12de6741
+    image: quay.io/konflux-ci/release-service-utils:latest@sha256:1b0e2beb0c3bd869dfed05ad4fa8d3b2450d952b83a87e840d0ad000a8219a01
     imagePullPolicy: IfNotPresent
     env:
     - name: DESIRED_GIT_REF
