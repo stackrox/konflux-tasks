@@ -38,7 +38,7 @@ spec:
   - name: update-bigquery
     # GCP CLIs aren't available in Quay or in the Red Hat Registry. If the availability of Google's registry becomes a
     # problem for our pipelines stability, we can set up image mirroring.
-    image: gcr.io/google.com/cloudsdktool/google-cloud-cli:stable@sha256:7bc52c3e0b3be29d0105cf748e90e699527c079f336d9bfdda99d21edb1d9ada
+    image: gcr.io/google.com/cloudsdktool/google-cloud-cli:stable@sha256:74c6a109e6c1ddadb71e9374bb05daa40da8db408d9bd64132c804bf2c210dcc
     imagePullPolicy: IfNotPresent
     volumeMounts:
     - name: gcp-service-account
