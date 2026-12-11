@@ -38,7 +38,7 @@ spec:
     - $(params.SOURCE_ARTIFACT)=/var/workdir/source
   - name: determine-image-expiration
     # We need git and toolbox image has it.
-    image: registry.access.redhat.com/ubi9/toolbox:latest@sha256:935912ca288fd41d3b52e25e1f223387b50c2fdd1eb392078d5bd0216e39b061
+    image: registry.access.redhat.com/ubi9/toolbox:latest@sha256:3f80b529bc2d7637eec0fd0db19a8671e04454dacecd7356905388e65295dcf7
     imagePullPolicy: IfNotPresent
     env:
     - name: SOURCE_BRANCH
