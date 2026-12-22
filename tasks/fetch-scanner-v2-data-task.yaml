@@ -62,7 +62,7 @@ spec:
 
   - name: fetch-scanner-data
     # We need git and toolbox image has it.
-    image: registry.access.redhat.com/ubi9/toolbox:latest@sha256:1267dd1b7a41ef0ebe11f54fe9ed418145f88705496ddecf087745607edb25ae
+    image: registry.access.redhat.com/ubi9/toolbox:latest@sha256:90dfa3aeb6332a57349af35ae05989c39acb73c129d09194d0794a85d2b5e4c6
     imagePullPolicy: IfNotPresent
     workingDir: /var/workdir/source
     # Blobs for tagged builds are built on GHA in https://github.com/stackrox/scanner.
