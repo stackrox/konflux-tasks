@@ -36,7 +36,7 @@ spec:
     description: Image reference of the output image containing both the repository, the tag and the digest.
   steps:
   - name: retag-image
-    image: quay.io/konflux-ci/release-service-utils:latest@sha256:0b6123654879797fd4947e5fac5511782512084b59d493226600ff8999afb863
+    image: quay.io/konflux-ci/release-service-utils:latest@sha256:86bc33dbbd950e8752f5fb83ebc80369c69fe69c758008399123c3e91058c47c
     imagePullPolicy: IfNotPresent
     script: |
       #!/usr/bin/env bash
